@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 510" fill="none">
+  <title>Passing the conversation</title>
+  <desc>A yellow desktop and a blue laptop in trainers reach for the same speech bubble.</desc>
+  <style>
+    .ink {fill:#181813}
+    .paper {fill:#fffdf4}
+    .gold {fill:#ffbf32}
+    .blue {fill:#5b75ff}
+    .limb {stroke-width:14}
+    .detail {stroke-width:2.7}
+    .thin {stroke-width:2}
+  </style>
+  <defs>
+    <!-- A rubber-soled shoe, drawn from the ankle -->
+    <g id="shoe">
+      <path class="paper" d="M-21-1Q-24 4-23 15C-28 23-29 39-26 44C-22 51 62 51 74 46C87 41 81 15 65 9C56 5 45 7 37 9Q28 5 20-7C17-11 11-11 6-6C-4 1-15-9-21-1Z"/>
+      <path class="ink" d="M-24 17Q-23 6-21 1C-17-4-8 4 4-2L14-8L34 10Q13 15 9 34L-26 33Z"/>
+      <path d="M-27 33Q32 39 79 31M14 34Q19 15 40 9M40 14Q50 10 59 13" class="detail"/>
+      <path stroke="#fffdf4" stroke-width="4" d="M11-1L4 5M17 4L10 11M22 9L16 16"/>
+      <path class="thin" d="M65 39l-1 4m6-5-1 5m6-6-1 4"/>
+    </g>
+    <g id="star">
+      <path fill="currentColor" stroke-width="3.5" d="M0-26C1-9 5-3 19 0C5 3 2 8 0 25C-2 7-6 3-19 0C-5-4-2-8 0-26Z"/>
+    </g>
+    <g id="face">
+      <g class="ink" stroke="none">
+        <ellipse cx="-10" cy="-8" rx="7.5" ry="17"/>
+        <ellipse cx="24" cy="-8" rx="7.5" ry="17"/>
+      </g>
+      <path d="M-37 13C-30 34 2 50 23 20M-43 16Q-38 15-33 10" stroke-width="5"/>
+      <path d="M-51 0l-6 8m14-6-5 8" stroke-width="3"/>
+    </g>
+  </defs>
+  <g stroke="#181813" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Floor -->
+    <g class="ink" stroke="none">
+      <path d="M40 461C81 448 277 448 340 455S298 471 174 471C83 471 17 468 40 461Z"/>
+      <path d="M388 460C417 449 609 448 695 457C759 467 647 472 536 472C436 472 363 469 388 460Z"/>
+    </g>
+    <!-- Striding legs -->
+    <path class="limb" d="M166 324Q150 387 102 362M228 327Q280 340 262 415M512 344Q460 359 469 417M601 349Q617 402 651 404"/>
+    <use href="#shoe" transform="translate(104 361) rotate(54)"/>
+    <use href="#shoe" transform="translate(260 413) rotate(-3)"/>
+    <use href="#shoe" transform="translate(468 413) scale(-1 1) rotate(-4)"/>
+    <use href="#shoe" transform="translate(650 399) scale(-1 1) rotate(17)"/>
+
+    <!-- Arms reaching in -->
+    <path class="limb" d="M262 250Q311 293 336 230M515 257C487 296 458 300 438 241"/>
+    <g class="paper">
+      <g transform="translate(-6 6)">
+      <path d="M312 215C304 206 300 190 308 186C316 181 324 200 332 196C340 194 349 179 356 179C364 179 366 187 357 196C367 189 378 187 380 195C381 200 376 205 371 208C380 206 383 214 377 220C369 229 346 234 334 229Z"/>
+      <path d="M313 215Q317 207 322 213C328 222 336 225 346 225C355 226 352 239 344 240Q332 241 319 230Q309 222 313 215Z"/>
+      <path d="M357 196l-7 5m21 7-15 5m-27-16q10 1 13 10" class="detail"/>
+      </g><g transform="translate(10 1)">
+      <path d="M437 236C452 224 459 204 447 201C439 199 435 217 427 214C421 212 410 195 401 198C394 201 397 210 404 217C392 209 382 212 383 220C384 225 388 229 395 233C385 230 383 239 392 246Q405 257 425 252Z"/>
+      <path d="M442 234Q437 228 432 234C427 242 418 246 409 247C400 248 402 260 411 261C423 262 450 246 442 234Z"/>
+      <path d="M404 217l8 6m-17 10 15 5m18-24q-10 2-13 10" class="detail"/></g>
+    </g>
+    <!-- The desktop -->
+    <g transform="rotate(-7 185 232)">
+      <path class="ink" d="M87 291L92 325L129 348H272Q280 347 280 338V313Z"/>
+      <path fill="#ffb322" d="M124 322L128 344H270Q278 344 278 339V321Z"/>
+      <path fill="#f59625" d="M137 115Q126 115 115 120L77 136Q63 141 63 155L67 293Q68 303 80 309L117 327L152 307Z"/>
+      <path class="gold" d="M133 115L266 120Q281 120 282 137L290 310Q291 328 275 328L128 330Q111 330 111 314L113 135Q113 115 133 115Z"/>
+      <path class="ink" d="M149 142Q131 143 131 161L130 234Q130 255 148 257Q198 261 251 257Q270 255 269 235L266 163Q265 146 248 145Z"/>
+      <path class="paper" stroke-width="3.1" d="M156 150Q138 151 138 169L137 232Q137 254 153 255Q207 259 252 255Q268 254 267 235L264 169Q264 152 246 152Z"/>
+      <use href="#face" transform="translate(218 200) rotate(-5)"/>
+      <rect class="ink" x="204" y="286" width="65" height="5" rx="2.5"/>
+      <path d="M254 300h11M82 159l1 48m8-52 1 49m8-53 1 50" stroke-width="4"/>
+      <g class="thin">
+        <path d="M78 277l-7 6m15-5-14 12m22-12-21 18m27-15-22 20m24-14-19 17m21-11-16 14m18-8-12 11m12-5-7 7"/>
+        <path stroke="#fff5b4" stroke-width="4" d="M120 177v-40q0-15 15-15h38"/>
+      </g>
+      <path class="ink" d="M137 284h14v14h-14z" stroke-width="2"/>
+    </g>
+    <path class="limb" d="M92 241Q23 235 36 304"/>
+    <g class="paper" transform="translate(36 300) rotate(-19)">
+      <path d="M-15 9C-27 17-27 38-16 42Q-15 50-6 49Q-2 57 9 50C22 52 32 39 23 26C35 34 38 14 17 8Z"/>
+      <path d="M-21 4Q-21-3-15-3Q0-1 13-5C23-8 26 9 17 11Q-2 16-15 13Q-21 12-21 4Z"/>
+      <path d="M-16 42q-4-6-1-12M-6 49q-4-6-1-12m16 13q-5-3-5-9m19-15q-12-9-15 4" class="detail"/>
+    </g>
+    <!-- The laptop -->
+    <g transform="rotate(6 587 260)">
+      <path class="ink" d="M531 140L672 134Q699 133 698 159L690 292Q689 312 674 316L605 323Z"/>
+      <path class="blue" d="M491 154Q493 137 509 137L661 134Q688 133 686 157L679 302Q679 315 666 316L479 316Z"/>
+      <path class="paper" d="M509 165Q510 155 519 155L654 153Q666 153 665 166L659 279Q659 292 648 292L507 293Q497 293 498 282Z"/>
+      <path d="M505 290L512 170Q513 162 521 162L660 160" stroke-width="3.2"/>
+      <path class="ink" stroke="none" d="M500 283L508 161L520 156L661 154L663 161L526 163Q514 162 514 174L506 291Z"/>
+      <use href="#face" transform="translate(554 224) scale(-1 1) rotate(-6)"/>
+      <path d="M583 145h2" stroke-width="5"/>
+      <path fill="#3a54dc" d="M432 336L498 311L690 312L689 325L647 355Q644 358 634 358L448 358Q433 358 432 344Z"/>
+      <path class="blue" d="M432 336L479 311L689 311L643 339H435Z"/>
+      <path class="ink" d="M640 340H433Q433 355 448 355H636L643 353L646 339Z"/>
+      <path stroke-width="2.9" d="M663 336l11-7"/>
+      <path class="ink" stroke="none" d="M497 316h155l-16 10H478Z"/>
+      <path d="M530 330h38l-6 4h-39z" stroke-width="2"/>
+      <path stroke="#b4c5ff" stroke-width="3" d="M492 224l5-65q1-16 16-16l42-1"/>
+    </g>
+    <path class="limb" d="M697 238Q761 258 714 312"/>
+    <g class="paper" transform="translate(714 309) scale(-1 1) rotate(-35)">
+      <path d="M-15 9C-27 17-27 38-16 42Q-15 50-6 49Q-2 57 9 50C22 52 32 39 23 26C35 34 38 14 17 8Z"/>
+      <path d="M-21 4Q-21-3-15-3Q0-1 13-5C23-8 26 9 17 11Q-2 16-15 13Q-21 12-21 4Z"/>
+      <path d="M-16 42q-4-6-1-12M-6 49q-4-6-1-12m16 13q-5-3-5-9m19-15q-12-9-15 4" class="detail"/>
+    </g>
+    <!-- One conversation -->
+    <g transform="rotate(-8 380 94)">
+      <path class="ink" transform="translate(4 6)" d="M293 85C293 49 331 30 383 30C432 30 471 50 471 86C471 122 438 144 381 145L341 167L349 142C314 136 293 115 293 85Z"/>
+      <path class="paper" d="M293 85C293 49 331 30 383 30C432 30 471 50 471 86C471 122 438 144 381 145L341 167L349 142C314 136 293 115 293 85Z"/>
+      <g class="ink" stroke="none"><circle cx="345" cy="89" r="11.5"/><circle cx="382" cy="89" r="11.5"/><circle cx="419" cy="89" r="11.5"/></g>
+    </g>
+    <!-- Ink accents -->
+    <path d="M238 44l23 26m-44-1 29 14m18-52 9 24M483 37l12-23m2 34 28-22m-19 37 28-7" stroke-width="5.3"/>
+    <use href="#star" transform="translate(53 98) rotate(-9)" color="#637afa"/>
+    <use href="#star" transform="translate(645 76) rotate(10)" color="#ffbf32"/>
+    <use href="#star" transform="translate(680 43) scale(.51)" color="#181813"/>
+    <use href="#star" transform="translate(370 322) scale(.76)" color="#181813"/>
+    <path d="M19 199q8-12 18-14m-13 28q3-8 14-13m680 1q13 7 17 16m-16 0q10 5 14 13M68 415h-28m33 11H59" stroke-width="3.6"/>
+  </g>
+</svg>
