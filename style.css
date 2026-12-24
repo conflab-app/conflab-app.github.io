@@ -166,10 +166,9 @@ h1 svg {
   letter-spacing: -.022em;
 }
 .primary { color: #fff; background: var(--blue) }
-.button.soon { margin: 0; cursor: default; background: #ffe4a3; box-shadow: none }
-.button:not(.soon):hover { color: inherit; background: #ffe4a3 }
+.button:hover { color: inherit; background: #ffe4a3 }
 .primary:hover { color: white; background: #203edc }
-.button:not(.soon):active { transform: translate(2px, 3px); box-shadow: 1px 1px var(--ink) }
+.button:active { transform: translate(2px, 3px); box-shadow: 1px 1px var(--ink) }
 .metadata {
   margin-top: 1.5rem;
   font-size: clamp(.88rem, 1.03vw, 1rem);
